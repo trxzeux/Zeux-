@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZEUX | Official Portal</title>
+    <!-- Elite Typography -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Inter:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="is-loading">
+
+    <!-- Loading Overlay -->
+    <div id="loader">
+        <div class="loader-content">
+            <span class="loader-logo">ZEUX</span>
+            <div class="loader-line"></div>
+            <p class="loader-text" onclick="initPortal()">GİRİŞ YAPMAK İÇİN TIKLA</p>
+        </div>
+    </div>
+
+    <!-- Background Engine -->
+    <div class="viewport-bg">
+        <video id="v-bg" loop playsinline>
+            <source src="video.mp4" type="video/mp4">
+        </video>
+        <div class="v-overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="portal-nav">
+        <div class="nav-inner">
+            <div class="nav-brand">ZEUX<span>/</span>OFFICIAL</div>
+            <div class="nav-socials">
+                <a href="https://www.instagram.com/trxzeux" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/oTrxzeux" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                <a href="https://kick.com/trxzeux" target="_blank"><i class="fas fa-bolt"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Unified Layout -->
+    <div class="portal-root">
+
+        <header class="id-section">
+            <div class="id-card glass">
+                <div class="avatar-box">
+                    <img src="profil.jpg" alt="Zeux" class="avatar">
+                    <div class="status-indicator"></div>
+                </div>
+                <div class="id-info">
+                    <h1 class="user-title">Zeux <span class="verified-wrapper"><i
+                                class="fas fa-certificate verified"></i><i
+                                class="fas fa-check check-overlay"></i></span></h1>
+                    <p class="user-role">JUST LOVING MYSELF / VIBE ONLY</p>
+                </div>
+            </div>
+        </header>
+
+        <section class="grid-section">
+            <!-- Social Matrix -->
+            <div class="grid-card glass social-matrix">
+                <h3><i class="fas fa-link"></i> CONNECT</h3>
+                <div class="matrix-links">
+                    <a href="https://www.instagram.com/trxzeux" class="matrix-item insta">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="https://x.com/oTrxzeux" class="matrix-item x-com">
+                        <i class="fab fa-x-twitter"></i>
+                        <span>X / Twitter</span>
+                    </a>
+                    <a href="https://kick.com/trxzeux" class="matrix-item kick">
+                        <i class="fas fa-bolt"></i>
+                        <span>Kick Stream</span>
+                    </a>
+                    <a href="https://www.tiktok.com/@thezeuxs" class="matrix-item tiktok">
+                        <i class="fab fa-tiktok"></i>
+                        <span>TikTok</span>
+                    </a>
+                    <a href="https://discord.gg/wFWCNbRv" class="matrix-item discord">
+                        <i class="fab fa-discord"></i>
+                        <span>Discord (Public)</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Vibe Sector -->
+            <div class="grid-card glass vibe-sector">
+                <div class="vibe-header">
+                    <span class="label">CURRENT STATUS</span>
+                    <span class="time" id="local-time">00:00:00</span>
+                </div>
+                <div class="vibe-content">
+                    <p class="vibe-quote">"Her detayda bir anlam, her adımda bir iz bırak."</p>
+                </div>
+                <div class="vibe-footer">
+                    <div class="visitor-stat">
+                        <i class="fas fa-eye"></i> <span id="v-count">...</span> SESSIONS
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Interaction Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
